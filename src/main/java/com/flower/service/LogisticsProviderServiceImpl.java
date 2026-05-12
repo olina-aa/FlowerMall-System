@@ -1,4 +1,4 @@
-package com.flower.logistics.service;
+package com.flower.service;
 
 public class LogisticsProviderServiceImpl {
 }

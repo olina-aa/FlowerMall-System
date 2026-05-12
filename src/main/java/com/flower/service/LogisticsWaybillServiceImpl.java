@@ -1,7 +1,7 @@
-package com.flower.logistics.service;
+package com.flower.service;
 
-import com.flower.logistics.entity.LogisticsWaybill;
-import com.flower.logistics.mapper.LogisticsWaybillMapper;
+import com.flower.entity.LogisticsWaybill;
+import com.flower.mapper.LogisticsWaybillMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

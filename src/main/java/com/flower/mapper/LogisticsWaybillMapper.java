@@ -1,6 +1,6 @@
-package com.flower.logistics.mapper;
+package com.flower.mapper;
 
-import com.flower.logistics.entity.LogisticsWaybill;
+import com.flower.entity.LogisticsWaybill;
 import org.apache.ibatis.annotations.*;
 
 import java.util.List;

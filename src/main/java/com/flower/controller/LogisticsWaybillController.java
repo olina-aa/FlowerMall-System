@@ -1,7 +1,7 @@
-package com.flower.logistics.controller;
+package com.flower.controller;
 
-import com.flower.logistics.entity.LogisticsWaybill;
-import com.flower.logistics.service.LogisticsWaybillService;
+import com.flower.entity.LogisticsWaybill;
+import com.flower.service.LogisticsWaybillService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;

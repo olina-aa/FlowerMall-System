@@ -1,7 +1,6 @@
-package com.flower.logistics.service;
+package com.flower.service;
 
-import com.flower.logistics.entity.LogisticsWaybill;
-import org.springframework.stereotype.Service;
+import com.flower.entity.LogisticsWaybill;
 
 import java.util.List;
 

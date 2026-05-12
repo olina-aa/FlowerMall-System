@@ -1,8 +1,8 @@
-package com.flower.logistics.entity;
+package com.flower.entity;
 
 import java.util.Date;
 
-public class LogisticsProvider {
+public class LogisticsProvider {//物流商
     private Long providerId;
     private String providerName;
     private String contactPhone;
